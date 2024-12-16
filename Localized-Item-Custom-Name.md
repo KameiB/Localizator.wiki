@@ -60,7 +60,7 @@ Test it now with the following command:
 ![image](https://github.com/user-attachments/assets/259264b1-daca-45e2-b525-a75500df2a72)  
 \* Note: Localizator includes this lang key: `item.reccomplex.chaotic.Helm.chaotic.name=§o%1$s, the Helm of %2$s`
 
-
+### Notes
 If an item only contains the `LocName` tag and its placed on an Item Frame, when you look at it, it won't show its name (Vanilla behaviour).  
 ![image](https://github.com/user-attachments/assets/255d9e5a-02cf-4e0b-b860-71c4b8b11944)  
 
