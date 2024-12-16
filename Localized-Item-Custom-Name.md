@@ -1,4 +1,4 @@
-# Localized Item Custom Name  
+## Localized Item Custom Name  
 
 There may be times where you want to rename an existing item, but also want that name to be translatable.  
 
