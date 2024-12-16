@@ -2,7 +2,7 @@
 
 Adding a lore to a treasure item is cool, but Minecraft 1.12.2 `Lore` NBT tag is not translatable and also forcedly adds the `dark_purple` and `italic formatting` to the text.  
 ![image](https://github.com/user-attachments/assets/2087677c-2783-4bbb-9726-1069590bec09)  
-You can manually add formatting to it, though.  
+You can manually add formatting to the text, though.  
   
 Localizator adds a new NBT list tag, called `LocLore`, which works exactly the same as Vanilla's `LocName`, but for an item's Lore.  
 And, by default, the text is shown in `white` and no italic.  
