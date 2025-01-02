@@ -1,6 +1,6 @@
 # Localized Entity Name
 (At this point, this should be a piece of cake for you!)  
-With Localizator, you can also use a language key inside an Entity's CustomName NBT tag!  
+With Localizator, you can also use a language key inside an Entity's `CustomName` NBT tag!  
 
 So, instead of doing this:  
 ```
