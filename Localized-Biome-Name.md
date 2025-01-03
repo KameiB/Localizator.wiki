@@ -4,7 +4,7 @@ Localizator takes the registered biome name, and to translate it, expects to fin
 
 This means, you only need to create language keys for your biomes, and Localizator will use them to translate their names.  
 
-### Example:
+### Example
 `biome.traverse:autumnal_woods.name=Autumnal Woods`  
 
 You can get a list of all registered biomes using [CraftTweaker](https://www.curseforge.com/minecraft/mc-mods/crafttweaker)'s `/ct biomes` command.  
