@@ -15,6 +15,7 @@ The structure is as follows:
 }
 ```
 
+### Usage
 Test it now with the following command:  
 ```    
 /give @p stone 1 0 {display:{LocName:"tile.stone.andesiteSmooth.name"}}
