@@ -1,6 +1,7 @@
 # Localized Entity Name
-(At this point, this should be a piece of cake for you!)  
-With Localizator, you can also use a language key inside an Entity's `CustomName` NBT tag!  
+When an entity gets assigned a custom name, Minecraft directly displays the contents in its `CustomName` NBT tag as a String.  
+Localizator changes this behaviour to make Minecraft try and translate `CustomName` contents.  
+With this, now you can use a language key inside an Entity's `CustomName` NBT tag!  
 
 So, instead of doing this:  
 ```
@@ -15,6 +16,7 @@ you can do this:
 }
 ```  
 
+### Usage
 This also works for bosses! Try it out!  
 ```
 /summon minecraft:wither ~ ~ ~ {CustomName:"entity.localizator.KameiB.name"}
