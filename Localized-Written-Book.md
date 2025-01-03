@@ -40,6 +40,7 @@ This is how a FULLY localized Written Book looks like:
 	locAuthor: "book.lang.key.author"
 }
 ```  
+### Usage
 Test it now with the following command (you might need a Command Block!)  
 ```
 /give @p written_book 1 0 {pages:["{\"translate\":\"book.localizator.Example.page.1\"}"],locTitle:"book.localizator.Example.title",locAuthor:"book.localizator.Example.author"}
@@ -66,7 +67,8 @@ What? You want to add lore AND also support vanilla clients? Well, here it comes
 		Lore:["Awesome lore"]
 	}
 }
-```
+```   
+### Usage
 Test it with the following command (you WILL need a Command block!):  
 ```
 /give @p written_book 1 0 {pages:["{\"translate\":\"book.localizator.Example.page.1\"}"],locTitle:"book.localizator.Example.title",title:"This is a book",locAuthor:"book.localizator.Example.author",author:"KameiB",display:{LocLore:["book.localizator.Example.lore"],Lore:["Awesome lore"]}}
@@ -93,6 +95,7 @@ And yes, these tags are interchangeable! which means you can also do this:
 	}
 } 
 ```  
+### Usage
 Test it with the following command (you WILL need a Command block!):  
 ```
    /give @p written_book 1 0 {pages:["{\"translate\":\"book.localizator.Example.page.1\"}"],locTitle:"book.localizator.Example.title",author:"KameiB",display:{Lore:["Awesome lore"]}}
