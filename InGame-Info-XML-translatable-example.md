@@ -1,4 +1,9 @@
-This is an example config XML file for the **InGame Info XML** mod, that uses the new `lang` tag.  
+This is an example config XML file for the **[InGame Info XML](https://www.curseforge.com/minecraft/mc-mods/ingame-info-xml)** mod, using the `<lang>` tag, added by Localizator.  
+This `<lang>` tag should only include a language key. No arguments can be sent to the language key tho!  
+
+Remember to create a `.lang` file and the corresponding `lang keys`!  
+
+For config examples, please check [InGame-Info-Configs](https://github.com/Lunatrius/InGame-Info-Configs).
 
 ```  
 <?xml version="1.0" encoding="UTF-8" standalone="no"?>
