@@ -6,6 +6,8 @@ You can manually add formatting to the text, though.
   
 Localizator adds a new NBT list tag, called `LocLore`, which works exactly the same as Vanilla's `LocName`, but for an item's Lore.  
 And, by default, the text is shown in `white` and no italic.  
+I chose this behaviour to make Resource Pack and Modpack creators's life easier, and lift the burden of manually resetting any text formatting before applying the desired one.  
+
 \* Plus: You can choose a default color and/or formatting for the `LocLore` texts in Localizator's Client config! 😄  
 The structure is as follows:  
 ```
@@ -17,6 +19,7 @@ The structure is as follows:
 }
 ```  
 
+### Usage
 Test it now with the following command:  
 ```
 /give @p stone 1 0 {display:{LocLore:["tile.shulkerBoxGray.name"]}}
@@ -40,6 +43,7 @@ An item with `LocName`, `Lore` and `LocLore` will have this structure:
 }
 ```  
 
+### Usage
 Test it now with the following command:  
 ```
 /give @p stone 1 0 {display:{LocName:"tile.stone.andesiteSmooth.name",Lore:["Awesome lore"],LocLore:["tile.shulkerBoxGray.name"]}}
@@ -75,6 +79,7 @@ For this example, let's use a language key already included in Localizator:
 `event.boss.finished_=%s is unleashed!`  
 When creating the item, put your lang key inside the `LocLore` tag, and `"KameiB"` inside the `LocLoreArg` list tag.  
 
+### Usage
 Test it now with the following command:  
 ```
 /give @p minecraft:golden_sword 1 0 {display:{LocLore:["event.boss.finished_"],LocLoreArg:["KameiB"]}}
