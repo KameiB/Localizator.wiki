@@ -24,6 +24,29 @@ The structure is as follows:
 Luckily, Minecraft treats Signs contents as JSON.  
 Therefore, you can replace the `"text"` tag with `"translate"`, and its value with a lang key.  
 
+Like this:  
+```
+{
+    Text1:  
+    {  
+        "translate": "sign.my_structure.sign_name.text1"
+    }  
+    Text2:  
+    {  
+        "translate": "sign.my_structure.sign_name.text2"  
+    }  
+    Text3:  
+    {  
+        "translate": "sign.my_structure.sign_name.text3"  
+    }  
+    Text4:  
+    {  
+        "translate": "sign.my_structure.sign_name.text4"  
+    }  
+}  
+```  
+
+
 ### Example
 Try it now with the following command:  
 ```
