@@ -17,3 +17,5 @@
 * **[✔ Set Bonus](https://github.com/KameiB/Localizator/wiki/Set-Bonus-Config-file)**
 * **[🕷 SRParasites](https://github.com/KameiB/Localizator/wiki/SRParasites-Localized-Damage-sources)**
 
+## ✍ Localization good practices
+* **[🤖 ZenScript](https://github.com/KameiB/Localizator/wiki/ZenScript)**
