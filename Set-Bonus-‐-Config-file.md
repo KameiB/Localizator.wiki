@@ -1,4 +1,5 @@
 # Set Bonus mod
+![image](https://github.com/user-attachments/assets/c9d813c4-7f6a-4dc7-aa36-793679ddf1b9)  
 The "Set Bonus" mod lets you name Set and Bonus texts in its `.cfg` file.  
 
 ## Example (Sets)
@@ -34,5 +35,3 @@ Where `bonus.LeatherBonus` is a language key:
 ```  
 bonus.LeatherBonus=+3 Projectile Damage
 ```  
-
-![image](https://github.com/user-attachments/assets/c9d813c4-7f6a-4dc7-aa36-793679ddf1b9)
