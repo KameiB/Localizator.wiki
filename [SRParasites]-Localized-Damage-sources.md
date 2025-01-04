@@ -1,6 +1,7 @@
 # [Scape & Run: Parasites] Localized Damage sources
 SRParasites's Living and Sentient armor pieces can adapt to almost all kind of Damage sources.  
 Then shows them on the armor piece tooltip.  
+![SRParasites adaptation texts](https://github.com/user-attachments/assets/3eade38a-41c2-43e8-9faa-dcf085197e2b)
 
 If the Damage source is an entity, Localizator will look for its registered language key and translate it accordingly.  
 
@@ -71,6 +72,3 @@ explosion=Explosion
 player=Player  
 mob=Mob  
 ```
-
-This way, the damage sources will get cleanly translated!  
-![SRParasites adaptation texts](https://github.com/user-attachments/assets/3eade38a-41c2-43e8-9faa-dcf085197e2b)
