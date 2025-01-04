@@ -1,4 +1,4 @@
-# Set Bonus mod
+# Set Bonus - cfg file
 ![image](https://github.com/user-attachments/assets/c9d813c4-7f6a-4dc7-aa36-793679ddf1b9)  
 The [Set Bonus](https://www.curseforge.com/minecraft/mc-mods/set-bonus) mod lets you name Set and Bonus texts in its `.cfg` file.  
 
