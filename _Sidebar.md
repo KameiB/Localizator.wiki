@@ -1,8 +1,6 @@
 ## 🐥 Base
 * **[🐣 Home](https://github.com/KameiB/Localizator/wiki)**
 
-***
-
 ## 🥔 Minecraft Localization
 * **[💎 Item custom Name](https://github.com/KameiB/Localizator/wiki/Localized-Item-Custom-Name)**
 * **[💍 Item Lore](https://github.com/KameiB/Localizator/wiki/Localized-Item-Lore)**
