@@ -15,6 +15,7 @@ you can do this:
 	CustomName: "entity.dregorarl.Eagle.name"
 }
 ```  
+Localizator Mixins into the Neat mod, so it also translates entity names.  
 
 ### Usage (Command)
 This also works for bosses! Try it out!  
