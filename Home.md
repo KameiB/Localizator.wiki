@@ -1,8 +1,9 @@
 # Home
-Welcome to Localizator Wiki!  
-Localizator was born as a tool for RLCraft to help it reach non-english speakers, but can be used in any Modpack.   
+Welcome to the **Localizator Wiki**!  
+Localizator was born as a tool for [RLCraft](https://www.curseforge.com/minecraft/modpacks/rlcraft) to help it reach non-english speakers, but it can be used in any Modpack.   
 
-* It enhances Minecraft's localization capabilities  
+Localizator:  
+* Enhances Minecraft's localization capabilities  
 * Replaces hardcoded texts in several mods with language keys  
 * Includes language keys that are originally missing in Minecraft and many mods  
 * And, as a bonus, does some QoL tweaks
