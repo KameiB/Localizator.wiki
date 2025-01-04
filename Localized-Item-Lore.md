@@ -9,6 +9,8 @@ And, by default, the text is shown in `white` and no italic.
 I chose this behaviour to make Resource Pack and Modpack creators's life easier, and lift the burden of manually resetting any text formatting before applying the desired one.  
 
 \* Plus: You can choose a default color and/or formatting for the `LocLore` texts in Localizator's Client config! 😄  
+![image](https://github.com/user-attachments/assets/4a0633a9-8800-4e01-9017-b6463f298dc6)
+
 The structure is as follows:  
 ```
 {
