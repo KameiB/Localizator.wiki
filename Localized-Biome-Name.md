@@ -1,4 +1,6 @@
 # Localized Biome Name
+![Biome names](https://github.com/user-attachments/assets/6199aee0-5e0c-403c-8b3d-16c5c16075b5)
+
 Localizator checks the registered biome resource location, and to translate it, expects to find a language key with the following structure:  
 `biome.<mod_name>:<biome_resource_location>.name`  
 
@@ -120,5 +122,3 @@ biome.minecraft:mutated_mesa_rock.name=Mesa Plateau F M
 biome.minecraft:mutated_mesa_clear_rock.name=Mesa Plateau M  
 
 ```  
-
-![image](https://github.com/user-attachments/assets/083600af-a7b7-40c1-a72b-1ca6b157b681)
