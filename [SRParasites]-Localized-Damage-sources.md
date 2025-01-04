@@ -40,7 +40,7 @@ mob
 ```
 
 Localizator will look for those exact language keys and try to translate them.  
-So, please create the corresponding lang keys.  
+**So, please create the corresponding lang keys.**  
 These are included in Localizator:  
 ```
 inFire=Fire  
