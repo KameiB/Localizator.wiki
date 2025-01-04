@@ -72,3 +72,5 @@ player=Player
 mob=Mob  
 ```
 
+This way, the damage sources will get cleanly translated!  
+![SRParasites adaptation texts](https://github.com/user-attachments/assets/3eade38a-41c2-43e8-9faa-dcf085197e2b)
