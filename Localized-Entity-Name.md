@@ -28,7 +28,10 @@ _Boss with a localized CustomName_
 
 ### Usage (Survival Mode)
 Or rename a mob using a Name Tag with a language key as its value.  
-![image](https://github.com/user-attachments/assets/b480fe99-455f-49e5-9647-79091779096b)
+![image](https://github.com/user-attachments/assets/b480fe99-455f-49e5-9647-79091779096b)  
+
+![image](https://github.com/user-attachments/assets/edf93271-6c08-43d7-8ef3-31fe0dbb061b)
+
 
 ## Support for Vanilla clients
 If you want to keep support for Vanilla clients, there's a cheezy way to accomplish the desired result:  
