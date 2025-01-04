@@ -1,3 +1,6 @@
+## 🐥 Base
+* **[🐣 Home](https://github.com/KameiB/Localizator/wiki)**
+
 ***
 
 ## 🥔 Minecraft Localization
