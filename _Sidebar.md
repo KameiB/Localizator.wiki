@@ -1,6 +1,7 @@
 ## 🐥 Base
 * **[🐣 Home](https://github.com/KameiB/Localizator/wiki)**
 
+
 ## 🥔 Minecraft Localization
 * **[💎 Item custom Name](https://github.com/KameiB/Localizator/wiki/Localized-Item-Custom-Name)**
 * **[💍 Item Lore](https://github.com/KameiB/Localizator/wiki/Localized-Item-Lore)**
@@ -10,7 +11,9 @@
 * **[🔲 Signs](https://github.com/KameiB/Localizator/wiki/Localized-Signs)**
 * **[📦 Container Name](https://github.com/KameiB/Localizator/wiki/Localized-Container-Name)**
 
+
 ## 🍍 Mods Localization
 * **[💬 InGame Info XML](https://github.com/KameiB/Localizator/wiki/InGame-Info-XML-translatable-example)**
 * **[✔ Set Bonus](https://github.com/KameiB/Localizator/wiki/Set-Bonus-Config-file)**
 * **[🕷 SRParasites](https://github.com/KameiB/Localizator/wiki/SRParasites-Localized-Damage-sources)**
+
