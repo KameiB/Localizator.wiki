@@ -48,6 +48,8 @@ Like this:
 
 
 ### Example
+![image](https://github.com/user-attachments/assets/f8eb3c8e-69a7-48f6-b811-f711c2884dcc)
+
 Try it now with the following command:  
 ```
 /give @p sign 1 0 {BlockEntityTag:{Text1:"{\"translate\":\"entity.Parrot.name\"}",Text2:"{\"translate\":\"entity.Chicken.name\"}",Text3:"{\"translate\":\"entity.Pig.name\"}",Text4:"{\"translate\":\"entity.localizator.KameiB.name\"}"}}  
