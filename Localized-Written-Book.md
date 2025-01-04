@@ -44,7 +44,9 @@ This is how a FULLY localized Written Book looks like:
 Test it now with the following command (you might need a Command Block!)  
 ```
 /give @p written_book 1 0 {pages:["{\"translate\":\"book.localizator.Example.page.1\"}"],locTitle:"book.localizator.Example.title",locAuthor:"book.localizator.Example.author"}
-```
+```  
+![image](https://github.com/user-attachments/assets/4db30f9b-fde4-4464-ba98-dc3062887b7d)
+
 ![image](https://github.com/user-attachments/assets/07cd01c1-b088-4141-8798-f8c68db03451)
 
 ## Support for Vanilla clients
