@@ -1,4 +1,4 @@
-# [Scape & Run: Parasites] Localized Damage sources
+# Scape & Run: Parasites - Localized Damage sources
 [SRParasites](https://www.curseforge.com/minecraft/mc-mods/scape-and-run-parasites)'s Living and Sentient armor pieces can adapt to almost all kind of Damage sources.  
 Then shows them on the armor piece tooltip.  
 ![SRParasites adaptation texts](https://github.com/user-attachments/assets/3eade38a-41c2-43e8-9faa-dcf085197e2b)
