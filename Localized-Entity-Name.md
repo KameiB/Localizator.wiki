@@ -16,7 +16,7 @@ you can do this:
 }
 ```  
 
-### Usage
+### Usage (Command)
 This also works for bosses! Try it out!  
 ```
 /summon minecraft:wither ~ ~ ~ {CustomName:"entity.localizator.KameiB.name"}
@@ -25,6 +25,7 @@ This also works for bosses! Try it out!
 ![image](https://github.com/user-attachments/assets/6aad91a8-e349-4697-a707-4dbfa6425a7c)  
 _Boss with a localized CustomName_  
 
+### Usage (Survival Mode)
 Or rename a mob using a Name Tag with a language key as its value.  
 ![image](https://github.com/user-attachments/assets/b480fe99-455f-49e5-9647-79091779096b)
 
