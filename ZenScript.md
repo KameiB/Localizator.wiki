@@ -16,7 +16,7 @@ item.fishingRod.name=Ancient Fishing Rod
 Keep in mind, Minecraft manages language keys as follows:  
 1. Read all lang keys inside Minecraft's JAR, from first to last, as they appear.
 2. Load each mod's JAR name in alphabetical order, and read its `.lang` file.  
-Note: If the Minecraft instance has the `Resource Loader` mod, the `resources/minecraft` folder gets read before all mods. Then the mods' `.lang` files, then `resources` subfolders.
+Note: If the Minecraft instance has the `Resource Loader` mod, the `resources/minecraft` folder gets read before all mods. Then each mods' `.lang` file, then that mod's corresponding `resources` subfolder.
 3. Load each Resource Pack from bottom to top, as they appear in the Resource Packs page.  
 
 On each step, if Minecraft finds a lang key that previously read, it updates its HashMap with the new value.  
